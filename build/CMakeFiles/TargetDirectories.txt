@@ -1,0 +1,5 @@
+/home/sonia/Documents/calculator/build/CMakeFiles/Calculator.dir
+/home/sonia/Documents/calculator/build/CMakeFiles/edit_cache.dir
+/home/sonia/Documents/calculator/build/CMakeFiles/rebuild_cache.dir
+/home/sonia/Documents/calculator/build/CMakeFiles/Calculator_autogen_timestamp_deps.dir
+/home/sonia/Documents/calculator/build/CMakeFiles/Calculator_autogen.dir
